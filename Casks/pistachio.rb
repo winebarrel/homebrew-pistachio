@@ -6,25 +6,25 @@ cask "pistachio" do
     end
   end
 
-  version "1.93.0"
+  version "1.94.0"
 
   on_macos do
     on_arm do
-      sha256 "2dfdefbda64d04a0d14cb29367ce0392759614e9878cbec790f40cd9f6e5846b"
+      sha256 "bbfc734bd0675a974f49322e6a2db35eb35b7eed4a7f466fc2a2632c97035b60"
       url "https://github.com/winebarrel/pistachio/releases/download/v#{version}/pistachio_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d296917d75e1c34b8383fa76824202e207edb3293c54dd7e8a4fe619921270ee"
+      sha256 "a8e034155a5b0ec3333b9f5560c036c41e802c1e59db44f8bf3bb162ad41921b"
       url "https://github.com/winebarrel/pistachio/releases/download/v#{version}/pistachio_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "dccec341e09592098a2979f562823b2b27c3e223acb6bcbc908fc9ad79d93dc7"
+      sha256 "ac75665ebf3a6af0e37214b5d768218e3e2a27aebad67cbae46c2677f03b1b10"
       url "https://github.com/winebarrel/pistachio/releases/download/v#{version}/pistachio_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1fe3123ecc02389d611e1cdcd69347f17417fa6acb69a3c10844fd6997b4e034"
+      sha256 "3cb6450e0d022d5c15134085551ae392a2f82aa35655293e6e3b8d90a1a790e0"
       url "https://github.com/winebarrel/pistachio/releases/download/v#{version}/pistachio_#{version}_linux_amd64.tar.gz"
     end
   end
